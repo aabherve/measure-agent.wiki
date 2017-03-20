@@ -1,10 +1,10 @@
 ## Build Application
-
+```
 > mkdir ./measure-agent
 > cd ./measure-agent
 > git clone https://github.com/aabherve/measure-agent.git
 > mvn package
-
+```
 ## Configura Application
 An property file 
 
@@ -21,7 +21,7 @@ An property file
 Example : 
 
 measure.repository.path=/home/measure/storage           
-measure.server.adress=194.2.241.244/measure                 
+measure.server.adress=xxx.xxx.xxx.xxx/measure                 
 measure.callback.adress= ip.of.current.computer
 measure.agent.name= MyAgent                                
 server.port=80  
